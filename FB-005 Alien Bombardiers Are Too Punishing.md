@@ -9,7 +9,7 @@
 | Status | Outcome not tracked |
 
 ## Observation
-Bombardiers see farther than any of my squads and fire twice per turn while ignoring cover. With four side by side, that is eight shots at my squad, which creates a kill zone. For comparison, the Alien Blaster fires once per turn and kills 1-2 squad members, while a single bombardier shot can kill 2-4 and ignore cover. They also threaten objectives that require protecting a structure. [Add how many missions you saw this in, and your losses, if you have it.]
+Bombardiers see farther than any of my squads and fire twice per turn while ignoring cover. With four side by side, that is eight shots at my squad, which creates a kill zone. For comparison, the Alien Blaster fires once per turn and kills 1-2 squad members, while a single bombardier shot can kill 2-4 and ignore cover. They also threaten objectives that require protecting a structure. I encountered at least 3 bombardiers stacking together per mission.
 
 ## Problem
 Lethality is very high with little counterplay, and because the faction has few unit types, bombardiers spawn often. The threat feels overtuned in the earlier stages of a campaign, and their spawn rate feels high in later stages.
