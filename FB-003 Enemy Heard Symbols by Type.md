@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Type | UX / information |
-| Game Version | Quasimorph [version] |
+| Game Version | Quasimorph 0.8.5 |
 | Reported | 1 Feb 2025 |
 | Community response | 8 positive reactions |
 | Status | Open (not implemented as of Nov 2026) |
