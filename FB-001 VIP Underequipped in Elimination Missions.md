@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Type | Balance / consistency |
-| Game Version | Quasimorph [version] |
+| Game Version | Quasimorph 0.8.5 (Steam Beta Branch)|
 | Reported | 1 Feb 2025 |
 | Community response | 4 positive reactions |
 | Status | Fixed in beta hotfix 0.8.7.344s.7abaeda |
