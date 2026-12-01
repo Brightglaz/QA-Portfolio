@@ -34,4 +34,4 @@ In the current version, a gear button on the cargo screen lets the player edit a
 
 This matches the last part of my Option 2 (assignable categories per tab) and is close to my "smarter Unload All" idea, though it works through the sort button. The developers call it the most requested feature and other players suggested similar ideas, so I can't say my post led to it.
 
-![Cargo screen in the current version [version]: the gear button edits the tab, and the header shows its category name](QA%20Evidence/newcargo.png)
+![Cargo screen in the current version 1.0 : the gear button edits the tab, and the header shows its category name](QA%20Evidence/newcargo.png)
