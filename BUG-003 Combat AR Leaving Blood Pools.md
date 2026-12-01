@@ -2,18 +2,18 @@
 |---|---|
 | Severity | Low-Medium |
 | Game Version | Quasimorph 0.8 |
-| Platform | Steam, Window |
+| Platform | Steam, Windows |
 | Reported | 23 Oct 2024 |
 | Reproducibility | Always |
-| Status | Fixed |
+| Status | Fixed (developer confirmed) |
 
 ## Summary 
-Combat ARs leave blood pools and trails when damaged, whereas it should've been oil-like, similar to previous patches.
+Combat ARs leave blood pools and trails when damaged, whereas it should be oil-like, similar to previous patches.
 
 ## Steps to Reproduce
 1. Start a mission where Combat ARs are often deployed, fighting factions such as Realware or ANCOM.
 2. Damage a combat AR with piercing type weaponry.
-3. Observer the trail and the pools left on the floor.
+3. Observe the trail and the pools left on the floor.
 
 ## Expected Results
 Combat ARs leave oil, consistent with previous patches.
