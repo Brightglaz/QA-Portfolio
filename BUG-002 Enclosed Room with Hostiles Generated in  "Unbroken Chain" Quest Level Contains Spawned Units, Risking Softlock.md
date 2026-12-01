@@ -1,3 +1,5 @@
+# BUG-002 Enclosed Room with Hostiles Generated in  "Unbroken Chain" Quest Level Contains Spawned Units, Risking Softlock
+
 | Field | Value |
 |---|---|
 | Severity | High |
