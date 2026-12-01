@@ -1,3 +1,5 @@
+# [BUG] Elevator Already in the Broken State on Arrival at First Floor of Oddibjord-3 Story Quest
+
 | Field | Value |
 |---|---|
 | Severity | High |
