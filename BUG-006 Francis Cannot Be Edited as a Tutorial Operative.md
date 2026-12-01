@@ -8,7 +8,7 @@
 | Reported | 16 Oct 2024 |
 | Reproducibility | Always, when the training/tutorial is chosen with random operatives |
 | Mods | None. All mods were disabled to rule out a conflict, with the same result. |
-| Status | Fixed (version not tracked) |
+| Status | Fixed (verified in later build) |
 
 ## Summary
 When a new game starts with random operatives and the training/tutorial is chosen, one of the operatives is guaranteed to be Francis. He replaces one of the random operatives, effectively removing one of the randomized operative. His genome cannot be edited: he does not appear in the "Select the operator to develop" list, even though he is in the roster and his clone can be replicated.
