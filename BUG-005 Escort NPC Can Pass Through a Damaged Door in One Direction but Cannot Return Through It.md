@@ -1,3 +1,4 @@
+# [BUG] Escort NPC Can Pass Through a Damaged Door in One Direction but Cannot Return Through It
 
 | Field | Value |
 |---|---|
