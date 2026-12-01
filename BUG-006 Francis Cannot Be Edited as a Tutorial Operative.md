@@ -24,7 +24,7 @@ When a new game starts with random operatives and the training/tutorial is chose
 Every operative in the roster, including Francis, can be selected for genome editing. Alternatively, he is not added in place of a random operative.
 
 ## Actual Result
-Francis is in the roster but cannot be edited, and he uses up one of the random operative slots (it should 4 four operative on the left, and 3 on the right. The count is off because I gained another operative).
+Francis is in the roster but cannot be edited, and he uses up one of the random operatives slots (There should be 4 operatives on the left and 3 on the right; the left shows one extra because I gained another operative).
 
 ## Evidence
 ![Left: Francis is in the operative list. Right: Francis is missing from the "Select the operator to develop" list](QA%20Evidence/Random_Operative_setting_francis_missing.png)
