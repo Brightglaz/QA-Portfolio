@@ -5,7 +5,7 @@
 | Platform | Steam, Windows |
 | Reported | 25 Jul 2024 |
 | Reproducibility | Seen on a retry after the first operative died on a later level. The developer reports it works for most players. |
-| Status | Fixed |
+| Status | Fixed (hotfix 0.7.109s) |
 
 ## Summary
 On my second attempt at the Obbibjord-3 story mission, the elevator at the top middle of the first floor was already in its broken state and could not be interacted with. This elevator is the only way to reach the other levels, and entering it starts the quest line. The story dialogue and the scripted supply drops did not trigger. The softlock cleared only after forfeiting the mission and then closing and reopening the game.
