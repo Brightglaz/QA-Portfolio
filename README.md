@@ -42,7 +42,7 @@ This repository collects selected bug reports and feedback I wrote as a communit
 3. Change one variable at a time to narrow down the cause, and compare against other builds or similar cases.
 4. Separate what I observed from what I think. Hypotheses are labeled as hypotheses, and my expected behavior is labeled as my expectation, not a confirmed requirement.
 5. Record the developer's response accurately. Where a report says "fixed," it notes the basis (developer reply, patch note, or my own retest in a later build). I don't claim a report caused a change unless the developers said so.
-6. 6. Follow up when asked for more information, such as the version, mods or an in-game report.
+6. Follow up when asked for more information, such as the version, mods or an in-game report.
 
 ## Notes
 All mentioned games and its assets belong to their respective owners. This repository is not affiliated with the developers. Screenshots and videos are included only to document the reports.
