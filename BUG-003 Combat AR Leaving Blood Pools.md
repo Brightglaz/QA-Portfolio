@@ -1,3 +1,5 @@
+# [Bug] Combat AR Leaving Blood Pools
+
 | Field | Value |
 |---|---|
 | Severity | Low-Medium |
