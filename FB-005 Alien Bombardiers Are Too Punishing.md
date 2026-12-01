@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Type | Balance |
-| Game | Menace v0.6.5+16107 |
+| Game Version | Menace v0.6.5+16107 |
 | Reported | 8 Feb 2026 |
 | Community response | 99 thumbs-up, 36 thumbs-down; a long discussion thread |
 | Status | Outcome not tracked |
