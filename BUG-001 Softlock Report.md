@@ -5,22 +5,22 @@
 | Severity | High |
 | Suggested priority | High |
 | Game Version | Quasimorph 0.8.5 (Steam beta branch) |
-| Platform | Steam |
+| Platform | Steam, Windows |
 | Reported | 16 Jan 2025 |
 | Reproducibility | Seen once; not reliably reproducible |
-| Status | Fixed |
+| Status | No longer observed |
 
 ## Summary
-After a fight with a patrol team, I tried to move to a tile and the game stopped responding to movement, looking around (RMB) and the keybinds I tried (Tab, I, H, etc.). Only Esc still worked and a restart is required, which means the player need to redo the level. A developer suspects a previously unseen softlock involving AI patrols and said they would investigate.
+After a fight with a patrol team, I tried to move to a tile and the game stopped responding to movement, looking around (RMB) and the keybinds I tried (Tab, I, H, etc.). Only Esc still worked and a restart is required, which means the player needs to redo the level. A developer suspects a previously unseen softlock involving AI patrols and said they would investigate.
 
 ## Conditions 
 - **Mission:** Escort mission, the escort directly behind my character.
 - **Situation:** I had just fought a patrol team and was moving to the tile below the damaged container (bottom-left of the operative).
 
 ## Steps to Reproduce
-Steps cannot be reliably reproduced during gameplay. The following sequence describes the circumstances in which it occured:
+Steps cannot be reliably reproduced during gameplay. The following sequence describes the circumstances in which it occurred:
 
-1. Starts an Escor mission with the VIP following the player character.
+1. Starts an Escort mission with the VIP following the player character.
 2. Engage and fight a newly spawned enemy patrol team.
 3. After combat, attempt to move to the tile with a destroyed container.
 4. Attempt to move, look around, or use the in-game keybind.
