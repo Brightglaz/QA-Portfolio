@@ -11,7 +11,7 @@
 ## Observation
 Mr. Meatie is perishable. While fresh, it can be eaten and gives a piece of plastic. Once rotten, it is dead weight: eating it can poison the player and gives no plastic, so the only option is to throw it away. The Sunlight Coven's level 1 tech gives these burgers, which can pile up as rotten stacks.
 
-![Illustration when rotten Mr Meatie is disassembled)](QA%20Evidence/mr_meatie.png)
+![Mock-up: Illustration when rotten Mr Meatie is disassembled](QA%20Evidence/mr_meatie.png)
 
 ## Problem
 Rotten burgers burden the player's inventory and have no use.
