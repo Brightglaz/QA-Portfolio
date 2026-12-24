@@ -25,6 +25,7 @@ This repository collects selected bug reports and feedback I wrote as a communit
 | [BUG-004](BUG-004%20Elevator%20Already%20in%20the%20Broken%20State%20on%20Arrival%20at%20First%20Floor%20of%20Oddibjord-3%20Story%20Quest.md) | Quasimorph | Elevator already broken on arrival, Oddibjord-3 mission | High | 25 Jul 2024 | Fixed (hotfix 0.7.109s) |
 | [BUG-005](BUG-005%20Escort%20NPC%20Can%20Pass%20Through%20a%20Damaged%20Door%20in%20One%20Direction%20but%20Cannot%20Return%20Through%20It.md) | Quasimorph | Escort can pass a damaged door one way but not return | Low-Medium | 29 Oct 2024 | Fixed (Retested) |
 | [BUG-006](BUG-006%20Francis%20Cannot%20Be%20Edited%20as%20a%20Tutorial%20Operative.md) | Quasimorph | Francis Cannot Be Selected for Genome Editing When the Tutorial Adds Him as an Operative | Low-Medium | 16 Oct 2024 | Fixed (verified in later build) |
+| [BUG-007](BUG-007%20Enemy%20Animation%20Lock%20Upon%20Detection.md) | Quasimorph | Enemy Animation Lock Upon Detection | Low-Medium | 7 Oct 2026 | Fixed (verified in later build) |
 
 ## Feedback & Ideas
 
